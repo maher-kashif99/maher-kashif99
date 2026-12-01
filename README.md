@@ -12,7 +12,7 @@ BS Software Engineering student at COMSATS University Islamabad, Sahiwal Campus 
 
 ## Featured Projects
 
-- [Pakistani Law Assistant](https://github.com/maher-kashif99/law-assistant) — AI-powered legal guidance chatbot built with LLMs. (Repository currently empty — under development.)
+- [Pakistani Law Assistant](https://github.com/maher-kashif99/law-assistant) — AI-powered legal guidance chatbot built with LLMs.
 - [Private Chat Application](https://github.com/maher-kashif99/CHAT-APPLICATION) — Private, real-time chat app built with Flutter and Supabase.
 - [E-commerce Portfolio](https://github.com/maher-kashif99/ecom_portfolio) — E-commerce portfolio website built with HTML, CSS and JavaScript.
 - [Motion Designer Portfolio](https://github.com/maher-kashif99/motion_designer_portfolio) — Motion designer portfolio website with modern CSS animations.
