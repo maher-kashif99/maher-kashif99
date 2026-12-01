@@ -19,11 +19,11 @@ BS Software Engineering student at COMSATS University Islamabad, Sahiwal Campus 
 
 ### Other Projects
 
-- Cryptography Toolkit
-- Bank Management System (Java)
-- Motion-Controlled Sword Slicing Game (ESP32/Godot)
-- National Crisis Response Network
-- Smart Library Management System
+- [Cryptography Toolkit](https://github.com/maher-kashif99/cryptography-toolkit) — Encryption, decryption and hashing tools for secure data.
+- [Bank Management System](https://github.com/maher-kashif99/bank-management-system) — Bank Management System built with Java — account management, deposits, withdrawals and transactions.
+- [Motion-Controlled Sword Slicing Game](https://github.com/maher-kashif99/sword-slicing-game) — ESP32 and MPU-6050 motion controls with Godot 4.
+- [National Crisis Response Network](https://github.com/maher-kashif99/national-crisis-response-network) — Emergency and disaster response coordination system.
+- [Smart Library Management System](https://github.com/maher-kashif99/smart-library-management-system) — Book catalog, members and issue/return management.
 
 ## Contact
 
